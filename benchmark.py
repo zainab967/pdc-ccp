@@ -10,6 +10,8 @@ import re
 import csv
 import os
 
+import utils.transport
+import utils.session
 # Configuration
 RUNS_PER_TEST = 3  # Average over multiple runs
 RESULTS_FILE = "benchmark_results.csv"
